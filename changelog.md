@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.2.0-fork.4] - 2026-12-02
+
+### Documentation
+
+- Document `chagent` as the changelog generator in the contributing guide and simplify the guidance on unsolicited pull requests.
+
+### Maintenance
+
+- Update pnpm to `12.25.1` and refresh `chagent`, `@kitschpatrol/shared-config`, Vite, and Vitest. Move SCSS linting to Stylelint 18 and update pnpm's minimum release age exemption for `chagent`.
+- Remove redundant ESLint, CSpell, and Knip overrides now covered by the shared configuration.
+- Update the pinned GitHub Actions for Node.js setup, fork maintenance, GitHub releases, repository metadata syncing, and automated dependency updates.
+- Add `.claude/skills` to pnpm's workspace skill directories.
+
 ## [1.2.0-fork.3] - 2026-11-12
 
 ### Fixed
@@ -224,4 +239,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.2.0]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.1.1...1.2.0
 [1.2.0-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.1...1.2.0-fork.2
 [1.2.0-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.2...1.2.0-fork.3
-[Unreleased]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.3...HEAD
+[1.2.0-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.3...1.2.0-fork.4
