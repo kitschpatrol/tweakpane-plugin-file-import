@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.2.0-fork.5] - 2027-01-02
+
+### Maintenance
+
+- Update pnpm to `12.31.0` and refresh `chagent`, `@kitschpatrol/shared-config`, `tsdown`, `@tsdown/css`, Sass, and Vite. Both minified builds are slightly smaller ([#4](https://github.com/kitschpatrol/tweakpane-plugin-file-import/pull/4)).
+- Move the ESLint 10 exception for `eslint-plugin-jsx-a11y` to a pnpm `:peer` override and add peer overrides for `@napi-rs/wasm-runtime` to support emnapi `2.0.0-rc.2`.
+- Update pnpm's minimum release age exemptions for `chagent`, `lognow`, and `remark-mdat`.
+- Remove the redundant `ts/no-restricted-types` override, add `napi` to the CSpell dictionary, and exempt the explicit `css: string` export from ESLint autofixes to keep the published TypeScript declarations self-contained.
+- Update the pinned GitHub Actions for fork maintenance, release notes, and automated dependency updates. Fetch the full Git history for dependency updates and use `git merge-base --is-ancestor` to verify that release tags are on the default branch.
+- Extend the copyright notice for fork modifications through 2027.
+
 ## [1.2.0-fork.4] - 2026-12-02
 
 ### Documentation
@@ -240,3 +251,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.2.0-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.1...1.2.0-fork.2
 [1.2.0-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.2...1.2.0-fork.3
 [1.2.0-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.3...1.2.0-fork.4
+[1.2.0-fork.5]: https://github.com/kitschpatrol/tweakpane-plugin-file-import/compare/1.2.0-fork.4...1.2.0-fork.5
